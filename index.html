@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Missal’s Café - Franchise Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Kevin Missal’s Café</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li>
+                <a href="#franchise">Franchise</a>
+                <ul class="dropdown">
+                    <li><a href="#pre-opening">Pre-Opening</a></li>
+                    <li><a href="#ongoing">Ongoing Support</a></li>
+                    <li><a href="#marketing">Marketing</a></li>
+                </ul>
+            </li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+        </ul>
+        <div class="cta-buttons">
+            <button>Contact Us</button>
+            <button>Apply Now</button>
+        </div>
+        <div class="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Kevin Missal’s Café Franchise</h1>
+            <p>Join the revolution in café franchising with expert support and proven success.</p>
+            <div class="cta-buttons">
+                <button>Learn More</button>
+                <button>Get Started</button>
+            </div>
+      
+    </section>
+
+    <!-- Franchise Support Tabs -->
+    <section id="franchise" class="franchise-support">
+        <h2>Comprehensive Franchise Support</h2>
+        <div class="tabs">
+            <button class="tab-button active" data-tab="pre-opening">Pre-Opening</button>
+            <button class="tab-button" data-tab="ongoing">Ongoing Support</button>
+            <button class="tab-button" data-tab="marketing">Marketing</button>
+        </div>
+        <div id="pre-opening" class="tab-content active">
+            <div class="support-cards">
+                <div class="support-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Site Selection</h3>
+                    <p>Expert guidance in choosing the perfect location for your café.</p>
+                </div>
+                <div class="support-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Setup Assistance</h3>
+                    <p>Complete setup and training for a smooth launch.</p>
+                </div>
+            </div>
+        </div>
+        <div id="ongoing" class="tab-content">
+            <div class="support-cards">
+                <div class="support-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock assistance for all your operational needs.</p>
+                </div>
+                <div class="support-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Performance Tracking</h3>
+                    <p>Regular reports and insights to optimize your business.</p>
+                </div>
+            </div>
+        </div>
+        <div id="marketing" class="tab-content">
+            <div class="support-cards">
+                <div class="support-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Brand Promotion</h3>
+                    <p>National marketing campaigns to boost your visibility.</p>
+                </div>
+                <div class="support-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Local Campaigns</h3>
+                    <p>Tailored local marketing strategies for your area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Testimonials -->
+<section id="testimonials" class="testimonials">
+    <h2>What Our Franchisees Say</h2>
+    <div class="testimonial-slider">
+        <div class="testimonial-cards">
+            <div class="testimonial-card">
+                <img src="user1.jpg" alt="Franchise Owner">
+                <div class="stars">★★★★★</div>
+                <p>"Amazing support and great returns. Highly recommend!"</p>
+                <h4>John Doe</h4>
+                <p>New York, USA</p>
+            </div>
+            <div class="testimonial-card">
+               <img src="user2.jpg" alt="Franchise Owner">
+                <div class="stars">★★★★★</div>
+                <p>"The best franchise experience I've had. Smooth operations."</p>
+                <h4>Jane Smith</h4>
+                <p>Los Angeles, USA</p>
+            </div>
+            <div class="testimonial-card">
+               <img src="user3.jpg" alt="Franchise Owner">
+                <div class="stars">★★★★★</div>
+                <p>"From setup to success, everything was handled perfectly."</p>
+                <h4>Mike Johnson</h4>
+                <p>Chicago, USA</p>
+            </div>
+        </div>
+        <button class="slider-buttons prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-buttons next-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+</section>
+
+    <!-- FAQs -->
+    <section id="faqs" class="faqs">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What is the initial investment?</span>
+                <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+                <p>The initial investment ranges from $100,000 to $200,000 depending on location.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How long does it take to open?</span>
+                <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Typically 3-6 months from signing to opening.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What support do you provide?</span>
+                <i class="fas fa-plus faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+                <p>We provide pre-opening, ongoing, and marketing support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form">
+        <div class="form-container">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message / Note</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Submit</button>
+                </div>
+                <div class="success-message" id="successMessage">Form submitted successfully!</div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#franchise">Franchise</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faqs">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact Information</h4>
+                <p>Email: info@kevinmissalscafe.com</p>
+                <p>Phone: +1 (123) 456-7890</p>
+                <p>Address: 123 Cafe Street, City, State</p>
+            </div>
+            <div class="footer-column">
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Proven Business Model</li>
+                    <li>Expert Training</li>
+                    <li>Ongoing Support</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Franchise Agreement</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
